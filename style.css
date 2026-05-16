@@ -1,0 +1,21 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4,100px);
+    grid-template-rows: repeat(5,100px);
+    gap: 10px;
+}
+
+#pantalla {
+    text-align: right;
+    grid-column: 1/5;
+    font-size: 65px;
+}
+
