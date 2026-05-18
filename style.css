@@ -13,9 +13,18 @@ body {
     gap: 10px;
 }
 
+input {
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 30px;
+}
 #pantalla {
+    width: 100%;
+    font-size: calc(1.5rem + 2vw); 
+    padding: 10px;
     text-align: right;
     grid-column: 1/5;
     font-size: 65px;
+    box-sizing: border-box;
 }
 
